@@ -1,0 +1,35 @@
+{
+  "name": "The Drive Crew · Device Test",
+  "identifier": "org.drivecrew.prototype.sidestore.devicetest",
+  "sourceURL": "https://raw.githubusercontent.com/noahmumbert-hub/mind-crew-sidestore/main/device-test.json",
+  "iconURL": "https://raw.githubusercontent.com/noahmumbert-hub/mind-crew-sidestore/main/icon.png",
+  "apps": [
+    {
+      "name": "The Drive Crew",
+      "bundleIdentifier": "org.drivecrew.prototype",
+      "developerName": "The Drive Crew",
+      "subtitle": "Device test · Station assignments",
+      "localizedDescription": "Device-test build with 250 authored station assignments, optional wellness context, trusted contacts, a ride handoff and local nap reminders. Physical iPhone acceptance is pending. Recreation and personal reflection only.",
+      "iconURL": "https://raw.githubusercontent.com/noahmumbert-hub/mind-crew-sidestore/main/icon.png",
+      "tintColor": "#193348",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "6",
+          "date": "2026-12-01T11:52:46Z",
+          "localizedDescription": "Device-test build with 250 authored station assignments, optional wellness context, trusted contacts, a ride handoff and local nap reminders. Physical iPhone acceptance is pending. Recreation and personal reflection only.",
+          "downloadURL": "https://raw.githubusercontent.com/noahmumbert-hub/mind-crew-sidestore/main/The-Drive-Crew-1.4-6.ipa",
+          "size": 5374630,
+          "minOSVersion": "26.0",
+          "sha256": "06cf9f42ec3f29b2b6e92dc314ce5d952a6925459163c7ce8f035fa363326cd1"
+        }
+      ],
+      "version": "1.4",
+      "versionDate": "2026-12-01T11:52:46Z",
+      "versionDescription": "Device-test build with 250 authored station assignments, optional wellness context, trusted contacts, a ride handoff and local nap reminders. Physical iPhone acceptance is pending. Recreation and personal reflection only.",
+      "size": 5374630,
+      "downloadURL": "https://raw.githubusercontent.com/noahmumbert-hub/mind-crew-sidestore/main/The-Drive-Crew-1.4-6.ipa"
+    }
+  ],
+  "news": []
+}
